@@ -4,9 +4,6 @@ A Machine Learning based web application developed using **Python and Streamlit*
 
 ## 🚀 Live Demo
 
-🔗 **Try the application online:**
-https://ecommercesalespridiction-pvrld52vgucpbsgnuvzhdt.streamlit.app/
-
 👉 **[Open E-Commerce Sales Prediction App](https://ecommercesalespridiction-pvrld52vgucpbsgnuvzhdt.streamlit.app/)**
 
 ## 📌 Project Overview
