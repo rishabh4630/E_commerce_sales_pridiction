@@ -303,4 +303,4 @@ Copyright © 2026 **Rishabh Singh Rajput**.
 
 GitHub: `rishabh4630`
 
-Repository: `E_commerce_sales_pridiction`
+Repository: (https://github.com/rishabh4630/E_commerce_sales_pridiction)
